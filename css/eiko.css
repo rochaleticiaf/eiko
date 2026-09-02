@@ -1,0 +1,542 @@
+/*stylesheet eiko.html*/
+
+/*COLORS:
+    #1A1A1A
+    #C2C2C2
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Murecho:wght@100..900&display=swap');
+
+html{
+  scroll-behavior: smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+main{
+    background-color: linear-gradient(rgba(238, 237, 242, 0.5), rgba(238, 237, 242, 0.3));
+    margin: 0.8rem;
+}
+
+.video-bg{
+    width: 100%;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+video{
+    width: 100%;
+}
+
+.overlay{
+    position: absolute;
+    top: 193px;
+    left: 42px;
+    z-index: 1;
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    position: absolute;
+    right: 0;
+}
+
+nav:hover{
+    background-color: rgba(25 25 25 / 0.5);
+}
+
+nav ul{
+    width: 100%;
+    list-style: none;
+    text-align: right;
+    padding-right: 60px;
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 10px 20px;
+}
+
+nav ul li a{
+    color: #C2C2C2;
+    text-decoration: none;
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 1rem;
+}
+
+.section-about-us{
+    width: 100%;
+    min-height: 100vh;
+    color: #1A1A1A;
+    display: grid;
+}
+
+.section-about-us .container{
+    display: grid;
+    grid-template-areas:
+        "branding blank slogan-small";
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3vh;
+    margin-left: 3vh;
+    margin-right: 3vh;
+    padding: 0;
+}
+
+.section-about-us .container-slogan-large{
+    display: grid;
+    grid-template-areas:
+        "slogan-large slogan-large slogan-large";
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0;
+}
+
+.section-about-us .container div.branding{
+    grid-area: branding;
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 1.1rem;
+    margin: 2rem;
+    margin-top: 5vh;
+}
+
+.section-about-us .container div.branding p{
+    margin-bottom: 2rem;
+}
+
+.section-about-us .container div.branding b{
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.section-about-us .container div.slogan-small{
+    grid-area: slogan-small;
+    text-align: right;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+
+.section-about-us .container2 div.slogan-large{
+    grid-area: slogan-large;
+    text-align: center;
+    align-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.slogan-small h3{
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 3rem;
+    margin: 0;
+    text-align: right;
+}
+
+.slogan-large h2{
+    font-family: "Syne", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: calc(5.4rem + 2vw);
+    margin: 0;
+    white-space: nowrap;
+}
+
+.section-arrivals{
+    width: 100%;
+    min-height: 100vh;
+    color: #1A1A1A;
+}
+
+.section-arrivals .container{
+    display: grid;
+    grid-template-areas:
+        "elm11 elm12 elm13"
+        "elm21 elm22 elm23"
+        "elm31 elm32 elm33"
+        "elm41 elm42 elm43"
+        "elm51 elm51 elm53";
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3vh;
+    margin-left: 3vh;
+    margin-right: 3vh;
+    margin-bottom: 10vh;
+    padding: 0;
+}
+
+.left-photo, .middle-photo, .right-photo{
+    width: 80%;
+    border-radius: 6px;
+}
+
+.section-arrivals .container #photo1{
+    grid-area: elm11;
+    text-align: right;
+    margin-top: 5vh;
+}
+
+.section-arrivals .container #photo2{
+    grid-area: elm12;
+    text-align: left;
+    margin-top: 5vh;
+}
+
+.section-arrivals .container #photo3{
+    grid-area: elm23;
+    text-align: left;
+}
+
+.section-arrivals .container #photo4{
+    grid-area: elm31;
+    text-align: right;
+}
+
+.section-arrivals .container #photo5{
+    grid-area: elm32;
+    text-align: left;
+}
+
+.section-arrivals .container #photo6{
+    grid-area: elm43;
+    text-align: left;
+    margin-bottom: 10vh;
+}
+
+.section-arrivals .container #photo7{
+    grid-area: elm51; 
+    text-align: center;
+}
+
+.section-arrivals .container #description-top{
+    grid-area: elm13;
+    text-align: left;
+    margin-top: 5vh;
+}
+
+.section-arrivals .container #description-kimono{
+    grid-area: elm22;
+    text-align: right;
+}
+
+.section-arrivals .container #description-top-white{
+    grid-area: elm33;
+    text-align: left;
+}
+
+.section-arrivals .container #description-hat{
+    grid-area: elm42;
+    text-align: right;
+}
+
+.section-arrivals .container #description-designer{
+    grid-area: elm53;
+    text-align: left;
+}
+
+.section-arrivals .container .about-photo{
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 1.1rem;
+    width: 80%;
+}
+
+.section-arrivals h4{
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.section-projects-slider-container{
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+}
+
+.slider-images{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.slider-images img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.slider-img{
+    width: 110px;
+    border-radius: 6px;
+    cursor: pointer;
+    position: relative;
+    transition: 0.7s ease;
+}
+
+.slider-images .slider-img:first-child, .slider-images .slider-img:last-child{
+    height: 480px;
+}
+
+.slider-images .slider-img:nth-child(2), .slider-images .slider-img:nth-child(6){
+    height: 560px;
+}
+
+.slider-images .slider-img:nth-child(3), .slider-images .slider-img:nth-child(4), .slider-images .slider-img:nth-child(5){
+    height: 665px;
+}
+
+.details{
+    position: absolute;
+    bottom: 43px;
+    left: 43px;
+    background-color: #1A1A1A;
+}
+
+.details h2{
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 26px;
+    text-align: left;
+    line-height: 44px;
+    text-align: left;
+    color: #eeedf2;
+    text-transform: uppercase;
+    transition: 0.7s ease;
+    display: none;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+.details p{
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 20px;
+    text-align: left;
+    line-height: 33px;
+    text-align: left;
+    color: #eeedf2;
+    text-transform: uppercase;
+    transition: 0.7s ease;
+    display: none;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.3rem;
+}
+
+.slider-img{
+    filter: grayscale(100%);
+    opacity: 0.9;
+}
+
+.slider-img.active{
+    width: 766px !important;
+    height: 750px !important;
+    filter: grayscale(0%);
+    opacity: 0.9;
+}
+
+.slider-img.active h1{
+    display: none;
+}
+
+.slider-img.active .details h2, .slider-img.active .details p{
+    display: block;
+}
+
+.section-eiko-bg{
+    width: 100%;
+    min-height: 85vh;
+    background-image: linear-gradient(rgb(255 255 255 / 1), rgb(255 255 255 / 0.5), rgba(25 25 25 / 1)), url(../img/footer.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+footer{
+    min-height: 15vh;
+    background-color: #1A1A1A;
+    color: #C2C2C2;
+}
+
+.containerfooter{
+    display: grid;
+    grid-template-areas:
+        "contacts follow newsletter"
+        "contacts legal newsletter";
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3vh;
+    margin-left: 3vh;
+    margin-right: 3vh;
+}
+
+.containerfooter div {
+    padding: 10px;
+}
+
+.containerfooter div.contacts{
+    grid-area: contacts;
+    text-align: center;
+}
+
+.containerfooter div.follow{
+    grid-area: follow;
+    text-align: center;
+}
+
+.containerfooter div.follow a{
+    text-decoration: none;
+    color: #C2C2C2;
+    opacity: 0.8;
+}
+
+.containerfooter div.eiko{
+    grid-area: eiko;
+    text-align: center;
+}
+
+.containerfooter div.newsletter{
+    grid-area: newsletter;
+    text-align: center;
+    position: relative;
+    max-width: 100%;
+}
+
+.containerfooter div.legal{
+    grid-area: legal;
+    text-align: center;
+}
+
+.containerfooter div.legal a{
+    text-decoration: none;
+    color: #C2C2C2;
+    margin: 1rem;
+    opacity: 0.8;
+}
+
+.f_title{
+    margin-top: 0.1rem;
+    margin-bottom: 1rem;
+    font-family: "Syne", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 1rem;
+}
+
+.f_description{
+    margin-bottom: 1rem;
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 0.9rem;
+}
+
+.containerfooter div .input-box{
+    white-space:nowrap;
+    padding: 0px;
+}
+
+input[type="email"]{
+    margin: 0.5rem;
+    border-width: thin;
+    text-align: start;
+    width: 60%;
+    padding: 0.5rem;
+    border: 2px solid #C2C2C2;
+    outline: none;
+    border-radius: 10px;
+    background-color: transparent;
+    opacity: 0.8;
+    color: #C2C2C2;
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+input::placeholder{
+    color: #C2C2C2;
+    opacity: 0.8;
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+#email-button{
+    margin: 0.5rem;
+    border-width: thin;
+    text-align: center;
+    width: 30%;
+    padding: 0.5rem;
+    border: 2px solid #C2C2C2;
+    border-radius: 10px;
+    background-color: #C2C2C2;
+    opacity: 0.8;
+    color: #1A1A1A;
+    cursor: pointer;
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+#email-button:hover {
+    border: 2px solid #C2C2C2;
+    background-color: transparent;
+    color: #C2C2C2;
+}
+
+.newsletter p.f_description{
+    font-family: "Murecho", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 60%;
+    color: #C2C2C2;
+    text-align: left;
+    margin: 0.5rem;
+    padding-left: 0.5rem;
+    opacity: 0.5;
+}
